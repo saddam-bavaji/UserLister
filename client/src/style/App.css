@@ -1,0 +1,50 @@
+/* App.css */
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+}
+
+.App {
+  text-align: center;
+}
+
+/* Navbar */
+nav {
+  background-color: #1e293b;
+  padding: 15px 30px;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Page container */
+.page-container {
+  padding: 40px;
+}
+
+/* Home page */
+.home-box {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.home-box h2 {
+  margin: 0;
+  color: #1e293b;
+}
